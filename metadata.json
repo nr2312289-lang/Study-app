@@ -1,0 +1,8 @@
+{
+  "name": "StudyMate AI",
+  "description": "All-in-one AI-powered SaaS study platform for school, college, and university students with Gemini-powered notes, topic explanations, doubt solving, PDF summarization, flashcards, study planning, MCQ practice, and academic progress tracking.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
